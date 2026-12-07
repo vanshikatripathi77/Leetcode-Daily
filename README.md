@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/vanshikatripathi77/Leetcode-Daily/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0014-longest-common-prefix](https://github.com/vanshikatripathi77/Leetcode-Daily/tree/master/0014-longest-common-prefix) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/vanshikatripathi77/Leetcode-Daily/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0044-wildcard-matching](https://github.com/vanshikatripathi77/Leetcode-Daily/tree/master/0044-wildcard-matching) |
 | [0115-distinct-subsequences](https://github.com/vanshikatripathi77/Leetcode-Daily/tree/master/0115-distinct-subsequences) |
 | [0151-reverse-words-in-a-string](https://github.com/vanshikatripathi77/Leetcode-Daily/tree/master/0151-reverse-words-in-a-string) |
 | [0257-binary-tree-paths](https://github.com/vanshikatripathi77/Leetcode-Daily/tree/master/0257-binary-tree-paths) |
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/vanshikatripathi77/Leetcode-Daily/tree/master/0042-trapping-rain-water) |
+| [0044-wildcard-matching](https://github.com/vanshikatripathi77/Leetcode-Daily/tree/master/0044-wildcard-matching) |
 | [0062-unique-paths](https://github.com/vanshikatripathi77/Leetcode-Daily/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/vanshikatripathi77/Leetcode-Daily/tree/master/0070-climbing-stairs) |
 | [0115-distinct-subsequences](https://github.com/vanshikatripathi77/Leetcode-Daily/tree/master/0115-distinct-subsequences) |
@@ -176,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/vanshikatripathi77/Leetcode-Daily/tree/master/0044-wildcard-matching) |
 | [0206-reverse-linked-list](https://github.com/vanshikatripathi77/Leetcode-Daily/tree/master/0206-reverse-linked-list) |
 | [0509-fibonacci-number](https://github.com/vanshikatripathi77/Leetcode-Daily/tree/master/0509-fibonacci-number) |
 ## Heap (Priority Queue)
@@ -248,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0044-wildcard-matching](https://github.com/vanshikatripathi77/Leetcode-Daily/tree/master/0044-wildcard-matching) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/vanshikatripathi77/Leetcode-Daily/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0881-boats-to-save-people](https://github.com/vanshikatripathi77/Leetcode-Daily/tree/master/0881-boats-to-save-people) |
 | [0948-bag-of-tokens](https://github.com/vanshikatripathi77/Leetcode-Daily/tree/master/0948-bag-of-tokens) |
